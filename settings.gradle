@@ -4,6 +4,6 @@ pluginManagement {
         maven { url 'https://maven.fabricmc.net/' }
     }
     plugins {
-        id 'fabric-loom' version '1.6-SNAPSHOT'
+        id 'fabric-loom' version '1.5'
     }
 }
