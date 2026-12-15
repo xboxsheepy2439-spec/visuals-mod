@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.visualsmod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MixinLevelRenderer",
+    "MixinPlayerRenderer",
+    "MixinGameRenderer",
+    "MixinPlayerInput",
+    "MixinScreen",
+    "MixinMainMenuScreen",
+    "MixinBlockRenderer",
+    "MixinLivingEntityRenderer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

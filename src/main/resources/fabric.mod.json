@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "visualsmod",
+  "version": "${version}",
+  "name": "Visuals Mod",
+  "description": "Comprehensive visual enhancement mod for Minecraft 1.21.11 (Fabric). Glass GUI, wings, halo, motion blur, planet skies, kill effects, and more.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/visualsmod/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.visualsmod.VisualsMod"]
+  },
+  "mixins": ["visualsmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "custom": {
+    "modmenu:modifiers": {
+      "itemgroup": "visualsmod_group"
+    }
+  }
+}

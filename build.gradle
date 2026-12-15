@@ -1,0 +1,33 @@
+plugins {
+    id 'fabric-loom' version '1.6-SNAPSHOT' apply false
+    id 'maven-publish'
+}
+
+version = '1.0.0'
+group = 'com.example.visualsmod'
+
+repositories {
+    mavenCentral()
+    maven { url 'https://maven.fabricmc.net/' }
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings 'net.fabricmc:yarn:1.21.11+build.2:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.17.0'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.110.0+1.21.11'
+    include 'net.fabricmc:fabric-loader:0.17.0'
+
+    // Optional: uncomment if you add Cloth Config later
+    // modImplementation 'me.shedaniel.cloth:cloth-config-fabric:15.0.106'
+}
+
+processResources {
+    filesMatching('fabric.mod.json') {
+        expand 'version': project.version
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}
